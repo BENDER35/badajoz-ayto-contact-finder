@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xIwaB7LKrII=",
+  "success": true,
+  "projectFilePath": "/home/bender/Documentos/badajoz-ayto-contact-finder/windows-dotnet/BadajozAytoContactos.csproj",
+  "expectedPackageFiles": [
+    "/home/bender/.nuget/packages/htmlagilitypack/1.11.49/htmlagilitypack.1.11.49.nupkg.sha512"
+  ],
+  "logs": []
+}
