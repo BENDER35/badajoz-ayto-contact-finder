@@ -62,3 +62,20 @@ Results are saved as `badajoz_ayto_results_YYYYMMDD_HHMMSS.{json,csv}` containin
 
 ## License
 MIT License# Test mirror
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`badajoz_ayto_search.py`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/badajoz-ayto-contact-finder.cmd` / `windows/badajoz-ayto-contact-finder.ps1`, o el proyecto .NET: `windows-dotnet/BadajozAytoContactos.csproj` | `powershell -ExecutionPolicy Bypass -File windows\badajoz-ayto-contact-finder.ps1 --list` · `windows\badajoz-ayto-contact-finder.cmd` |
+| Android (APK) | `android/badajoz-ayto-contact-finder.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/badajoz-ayto-contact-finder.sh` | `bash termux/badajoz-ayto-contact-finder.sh --install` · `bash termux/badajoz-ayto-contact-finder.sh --list` · `bash termux/badajoz-ayto-contact-finder.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/badajoz-ayto-contact-finder · GitLab: https://gitlab.com/BENDER_5000/badajoz-ayto-contact-finder
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
